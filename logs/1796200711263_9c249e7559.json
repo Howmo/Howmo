@@ -1,0 +1,225 @@
+{
+  "timestamp": "2026-12-02T08:38:31.107Z",
+  "ip": {
+    "client": "178.240.144.209",
+    "ipv4": "178.240.144.209",
+    "ipv6": "Не обнаружен",
+    "whois": "https://check-host.net/ip-info?host=178.240.144.209",
+    "ports": {
+      "source": 21159,
+      "destination": 5000,
+      "port80": "закрыт",
+      "port443": "закрыт",
+      "port22": "закрыт"
+    },
+    "dns": {
+      "hostname": "178.240.144.209",
+      "reverse": "Не определено"
+    }
+  },
+  "location": {
+    "continent": {
+      "code": "AS",
+      "name": "Asia"
+    },
+    "country": {
+      "name": "Turkey",
+      "code": "TR",
+      "flag": "",
+      "callingCode": "",
+      "isEU": false,
+      "currency": {
+        "code": "TRY",
+        "name": "Turkish Lira",
+        "symbol": "₺"
+      }
+    },
+    "region": {
+      "name": "Aydın",
+      "code": "35"
+    },
+    "city": "Davutlar",
+    "district": "",
+    "zip": "35580",
+    "coordinates": {
+      "latitude": 37.7339,
+      "longitude": 27.2928
+    },
+    "timezone": "Europe/Istanbul",
+    "mapUrl": "https://www.google.com/maps?q=37.7339,27.2928"
+  },
+  "network": {
+    "isp": "Turkcell Internet",
+    "org": "",
+    "as": "AS16135 Turkcell A.S.",
+    "asname": "TURKCELL-AS",
+    "connection": {
+      "type": "Мобильная сеть",
+      "quality": "Высокая",
+      "mobile": true
+    }
+  },
+  "request": {
+    "path": "/api/v2/9c249e7559b03068c34ea99280580d1ae17f9e2c132f058215d8a37728f14c2659c732/image.png",
+    "url": "https://fjdjdkdkdkdk.vercel.app/api/v2/9c249e7559b03068c34ea99280580d1ae17f9e2c132f058215d8a37728f14c2659c732/image.png",
+    "referer": {
+      "url": "https://telegra.ph/",
+      "domain": "telegra.ph",
+      "protocol": "https",
+      "path": "/"
+    },
+    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "acceptLanguage": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7",
+    "acceptEncoding": "gzip, deflate, br, zstd",
+    "connection": "close",
+    "cacheControl": "Неизвестно",
+    "dnt": false,
+    "secFetch": {
+      "dest": "image",
+      "mode": "no-cors",
+      "site": "cross-site",
+      "user": "Неизвестно"
+    },
+    "headers": {
+      "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "accept-encoding": "gzip, deflate, br, zstd",
+      "accept-language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7",
+      "access-control-allow-headers": "Content-Type, Authorization",
+      "access-control-allow-methods": "GET, OPTIONS",
+      "access-control-allow-origin": "*",
+      "connection": "close",
+      "date": "Wed, 02 Dec 2026 08:38:30 GMT",
+      "forwarded": "for=178.240.144.209;host=fjdjdkdkdkdk.vercel.app;proto=https;sig=0QmVhcmVyIGIxOWJlZDdkYmNhYjg4OGJkNzM5YzE2ZmJhZWRmZTdmNGEyNGVhOWQ4Nzc3ZmI5ZTkyYWVjMjU3YWZhZWJhYzE=;exp=1796201009",
+      "host": "fjdjdkdkdkdk.vercel.app",
+      "priority": "u=1, i",
+      "referer": "https://telegra.ph/",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"",
+      "sec-ch-ua-mobile": "?1",
+      "sec-ch-ua-platform": "\"Android\"",
+      "sec-fetch-dest": "image",
+      "sec-fetch-mode": "no-cors",
+      "sec-fetch-site": "cross-site",
+      "sec-fetch-storage-access": "none",
+      "user-agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "x-content-type-options": "nosniff",
+      "x-forwarded-for": "178.240.144.209",
+      "x-forwarded-host": "fjdjdkdkdkdk.vercel.app",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-frame-options": "DENY",
+      "x-matched-path": "/api/v2/[token]/image.png",
+      "x-real-ip": "178.240.144.209",
+      "x-vercel-deployment-url": "v0-standoff-2-skin-list-haqfpjx02-awologor-1928s-projects.vercel.app",
+      "x-vercel-forwarded-for": "178.240.144.209",
+      "x-vercel-id": "fra1::frc44-1796200709317-6f108b32e162",
+      "x-vercel-ip-as-number": "16135",
+      "x-vercel-ip-city": "Kar%C5%9F%C4%B1yaka",
+      "x-vercel-ip-continent": "AS",
+      "x-vercel-ip-country": "TR",
+      "x-vercel-ip-country-region": "35",
+      "x-vercel-ip-latitude": "38.45772",
+      "x-vercel-ip-longitude": "27.1142",
+      "x-vercel-ip-postal-code": "35580",
+      "x-vercel-ip-timezone": "Europe/Istanbul",
+      "x-vercel-ja4-digest": "t13d1517h2_8daaf6152771_cb7bf5808d99",
+      "x-vercel-oidc-token": "eyJraWQiOiJtcmstNDMwMmVjMWI2NzBmNDhhOThhZDYxZGFkZTRhMjNiZTciLCJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJvd25lcjphd29sb2dvci0xOTI4cy1wcm9qZWN0czpwcm9qZWN0OnYwLXN0YW5kb2ZmLTItc2tpbi1saXN0OmVudmlyb25tZW50OnByb2R1Y3Rpb24iLCJwcm9qZWN0IjoidjAtc3RhbmRvZmYtMi1za2luLWxpc3QiLCJpc3MiOiJodHRwczpcL1wvb2lkYy52ZXJjZWwuY29tXC9hd29sb2dvci0xOTI4cy1wcm9qZWN0cyIsImVudmlyb25tZW50IjoicHJvZHVjdGlvbiIsInBsYW4iOiJob2JieSIsImlhdCI6MTc5NjIwMDcwOSwibmJmIjoxNzk2MjAwNzA5LCJhdWQiOiJodHRwczpcL1wvdmVyY2VsLmNvbVwvYXdvbG9nb3ItMTkyOHMtcHJvamVjdHMiLCJwcm9qZWN0X2lkIjoicHJqX3hiVHBxTnZNNkw1bHY1VVdualU3UXNCc05QSDgiLCJvd25lcl9pZCI6InRlYW1fcE1UVUEzWmZNOXNsaW1HdmRFNmJMYXQwIiwiZXhwIjoxNzk2MjA3OTA5LCJvd25lciI6ImF3b2xvZ29yLTE5MjhzLXByb2plY3RzIiwic2NvcGUiOiJvd25lcjphd29sb2dvci0xOTI4cy1wcm9qZWN0czpwcm9qZWN0OnYwLXN0YW5kb2ZmLTItc2tpbi1saXN0OmVudmlyb25tZW50OnByb2R1Y3Rpb24ifQ.Afzjwrap8TouJfjQIPBVWcnpqJl7jXrDyE5IDW0dzusSrXDsc1E7ZiE6ehyd0NS_49j7bayENaUvz4cIRwM8i9za0nasNr3ydj0EROuqp9ghGMVo2KldJ40fjkOeovDXYPrJGUA9CxtamyFeDU3YvXtEwb_-SFzs9MProg9Y7VkaBTdZplwyqqaTkq5QG6IhKEJcL9cs9_z_DjpakS5Paj9C0Ufxiw6rFpgHCz7I9zsMpf02VVCeHyFiDXT3t0sMlLd9J7PmQAMr11XnAa_sZfIr1YAZblofK7ZEsgUJ7R_2iuLpVLLgs4MrEGE52ORHLvOKoBpcDyW0W1CpkzkJTw",
+      "x-vercel-proxied-for": "178.240.144.209",
+      "x-vercel-proxy-signature": "Bearer b19bed7dbcab888bd739c16fbaedfe7f4a24ea9d8777fb9e92aec257afaebac1",
+      "x-vercel-proxy-signature-ts": "1796201009",
+      "x-vercel-sc-basepath": "",
+      "x-vercel-sc-headers": "{\"x-vercel-function-platform\":\"vercel\\/proxy+serverless\",\"x-vercel-ept\":\"1\",\"Authorization\":\"Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJlbnYiOiJwcm9kdWN0aW9uIiwibmV4dFZlcnNpb24iOiIxNS4yLjgiLCJibG9jayI6ZmFsc2UsIm93bmVySWQiOiJ0ZWFtX3BNVFVBM1pmTTlzbGltR3ZkRTZiTGF0MCIsImRvbWFpbiI6ImZqZGpka2RrZGtkay52ZXJjZWwuYXBwIiwiZXhwIjoxNzk2MjA0NjMwLCJkZXBsb3ltZW50SWQiOiJkcGxfRk52dVJOb3JuRlVEZEtuRFNQQkE1VFNIVDMySyIsInBsYW4iOiJob2JieSIsInByb2plY3RJZCI6InByal94YlRwcU52TTZMNWx2NVVXbmpVN1FzQnNOUEg4IiwidW5saW1pdGVkIjpmYWxzZSwiaXNzIjoic2VydmVybGVzcyIsInJlcXVlc3RJZCI6ImZyYzQ0LTE3OTYyMDA3MDkzMTctNmYxMDhiMzJlMTYyIiwiaWF0IjoxNzk2MjAwNzEwfQ.U3lSsKjYtyo3-mysZJQ_plowRjW91Ky5-sLpJ6GHahQ\"}",
+      "x-vercel-sc-host": "iad1.suspense-cache.vercel-infra.com",
+      "x-vercel-sc-protocol": "https",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "browser": {
+    "name": "Mobile Chrome",
+    "version": "158.0.0.0",
+    "engine": "Blink",
+    "engineVersion": "Неизвестно",
+    "isOutdated": false
+  },
+  "os": {
+    "name": "Android",
+    "version": "10",
+    "isOutdated": false
+  },
+  "device": {
+    "type": "mobile",
+    "vendor": "Samsung",
+    "model": "Galaxy K",
+    "architecture": "arm64",
+    "battery": {
+      "level": "Неизвестно",
+      "charging": "❌"
+    }
+  },
+  "vpn": {
+    "status": "Не обнаружен",
+    "provider": "Turkcell Internet",
+    "confidence": 30,
+    "reasons": [
+      "Обнаружены заголовки прокси"
+    ]
+  },
+  "bot": {
+    "isBot": false,
+    "name": ""
+  },
+  "language": {
+    "primary": "ru-RU",
+    "region": "RU",
+    "all": [
+      {
+        "code": "ru-RU",
+        "quality": 1
+      },
+      {
+        "code": "ru",
+        "quality": 0.9
+      },
+      {
+        "code": "en-US",
+        "quality": 0.8
+      },
+      {
+        "code": "en",
+        "quality": 0.7
+      }
+    ]
+  },
+  "security": {
+    "headers": {
+      "contentSecurity": false,
+      "xContentType": true,
+      "xFrameOptions": true,
+      "xXssProtection": true,
+      "strictTransport": false,
+      "referrerPolicy": false
+    },
+    "tls": {
+      "version": "Неизвестно",
+      "cipher": "Неизвестно"
+    }
+  },
+  "behavior": {
+    "hasDoNotTrack": false,
+    "acceptsEncoding": true,
+    "acceptsCookies": false,
+    "usesCache": false,
+    "isDirectVisit": false
+  },
+  "timing": {
+    "hour": 8,
+    "day": 3,
+    "isWeekend": false,
+    "isDayTime": true,
+    "category": "День",
+    "dayCategory": "Рабочий день"
+  },
+  "performance": {
+    "processingTime": 321.35403299999996
+  },
+  "token": "9c249e7559b03068c34ea99280580d1ae17f9e2c132f058215d8a37728f14c2659c732"
+}
